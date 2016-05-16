@@ -74,7 +74,12 @@
 		export ACCESS_TOKEN_SECRET=
 		# Reddit envs
 		export USER_AGENT=
-
+		# EMAIL envs
+		export SMTP_SERVER=smtp.gmail.com
+		export SMTP_PORT=587
+		export LOGIN_USER=uno.is.odin.eidolon@gmail.com
+		export LOGIN_PASSWORD=ZVgn9QPc
+		export MY_EMAIL=dariocazzani?@gmail.com
 
 9. **Make sure to run After every reboot:**
 
