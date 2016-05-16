@@ -77,9 +77,9 @@
 		# EMAIL envs
 		export SMTP_SERVER=smtp.gmail.com
 		export SMTP_PORT=587
-		export LOGIN_USER=uno.is.odin.eidolon@gmail.com
-		export LOGIN_PASSWORD=ZVgn9QPc
-		export MY_EMAIL=dariocazzani?@gmail.com
+		export LOGIN_USER=
+		export LOGIN_PASSWORD=
+		export MY_EMAIL=
 
 9. **Make sure to run After every reboot:**
 
